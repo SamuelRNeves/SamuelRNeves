@@ -19,37 +19,37 @@
 
 ---
 
-## 👋 Sobre mim
+## Sobre mim
 
 Sou **desenvolvedor full stack** e **Analista de TI**, formado em **Sistemas de Informação** (IESGO, 2025). Construo **APIs em Java/Spring Boot**, **interfaces em React/Next.js** e **integrações entre sistemas** — e, por cuidar de infraestrutura no dia a dia, sei colocar o que eu desenvolvo no ar: servidores Linux, Docker, bancos de dados e cloud.
 
-- 🎯 **Busco:** vaga de Desenvolvedor Full Stack / Back-end Java (júnior)
-- 🛠️ **Hoje:** integro um ERP corporativo com outras ferramentas e desenvolvo uma plataforma interna de relatórios (Spring Boot + React + Oracle)
-- 🌱 **Estudando:** Java a fundo (do básico ao profissional) e boas práticas de APIs
-- 🌎 **Idiomas:** português nativo · inglês intermediário (B1 — EF SET)
+- **Busco:** vaga de Desenvolvedor Full Stack / Back-end Java (júnior)
+- **Hoje:** integro um ERP corporativo com outras ferramentas e desenvolvo uma plataforma interna de relatórios (Spring Boot + React + Oracle)
+- **Estudando:** Java a fundo (do básico ao profissional) e boas práticas de APIs
+- **Idiomas:** português nativo · inglês intermediário (B1 — EF SET)
 
-> 🇺🇸 *Full stack developer (Java · Spring Boot · React · TypeScript) based in Brazil. I build REST APIs, web apps and system integrations, and I deploy them myself. Open to opportunities.*
+> *Full stack developer (Java · Spring Boot · React · TypeScript) based in Brazil. I build REST APIs, web apps and system integrations, and I deploy them myself. Open to opportunities.*
 
 ---
 
-## 🚀 Projetos em destaque
+## Projetos em destaque
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 📈 [BMSS — Bitcoin Market Sentiment System](https://github.com/SamuelRNeves/bmss)
+### [BMSS — Bitcoin Market Sentiment System](https://github.com/SamuelRNeves/bmss)
 Monitora notícias e dados do Bitcoin e classifica o **sentimento do mercado** com IA. Meu TCC — front na Vercel e back-end Java rodando em VM na Oracle Cloud.
 
 `Next.js` `TypeScript` `Tailwind` `Java` `Spring Boot` `Python`
 
-<a href="https://bmss-sytem.vercel.app"><img src="https://img.shields.io/badge/▶%20Ver%20online-2ea043?style=flat-square" alt="Demo"/></a>
+<a href="https://bmss-sytem.vercel.app"><img src="https://img.shields.io/badge/Ver%20online-2ea043?style=flat-square" alt="Demo"/></a>
 <a href="https://github.com/SamuelRNeves/bmss"><img src="https://img.shields.io/badge/Código-181717?style=flat-square&logo=github" alt="Código"/></a>
 
 </td>
 <td width="50%" valign="top">
 
-### 🔁 [Relay — entrega de webhooks](https://github.com/SamuelRNeves/relay)
+### [Relay — entrega de webhooks](https://github.com/SamuelRNeves/relay)
 Serviço que recebe eventos e entrega webhooks com **fila, tentativas automáticas (retry) e painel** de acompanhamento — o tipo de peça que sustenta integrações em produção.
 
 `Java` `Maven` `Docker Compose`
@@ -62,7 +62,7 @@ Serviço que recebe eventos e entrega webhooks com **fila, tentativas automátic
 <tr>
 <td width="50%" valign="top">
 
-### 💳 Mensalli — cobrança recorrente
+### Mensalli — cobrança recorrente
 Micro-SaaS para pequenos negócios (personal trainers, academias, escolinhas): **gestão de alunos e cobrança recorrente via Pix e boleto**.
 
 `Java` `Spring Boot` `React`
@@ -72,7 +72,7 @@ Micro-SaaS para pequenos negócios (personal trainers, academias, escolinhas): *
 </td>
 <td width="50%" valign="top">
 
-### 📊 Carbom Report Hub
+### Carbom Report Hub
 Plataforma interna de relatórios para o time administrativo-financeiro: **API REST em Spring Boot sobre banco Oracle do ERP** e front em React/TypeScript. *(Projeto corporativo — código privado.)*
 
 `Java 17` `Spring Boot` `JDBC` `Oracle` `React` `TypeScript`
@@ -83,11 +83,11 @@ Plataforma interna de relatórios para o time administrativo-financeiro: **API R
 </tr>
 </table>
 
-<p align="center"><a href="https://github.com/SamuelRNeves?tab=repositories">Ver todos os repositórios →</a></p>
+<p align="center"><a href="https://github.com/SamuelRNeves?tab=repositories">Ver todos os repositórios</a></p>
 
 ---
 
-## 🧰 Stack
+## Stack
 
 <p align="center">
   <b>Back-end</b><br/>
@@ -104,20 +104,20 @@ Plataforma interna de relatórios para o time administrativo-financeiro: **API R
 
 ---
 
-## 💼 Experiência
+## Experiência
 
 | Período | Função | O que faço |
 |---|---|---|
 | 09/2025 – atual | **Analista de TI** · Carbom Brasil | Integrações com o ERP, automação de processos, plataforma interna de relatórios, administração de servidores, rede e VMware |
 | 2025 – atual | **Desenvolvedor Full Stack** · freelancer | Sites, sistemas web e APIs para clientes |
 
-🎓 **Bacharel em Sistemas de Informação** — IESGO (2021–2025)
+ **Bacharel em Sistemas de Informação** — IESGO (2021–2025)
 
 ---
 
 <div align="center">
 
-### 📬 Vamos conversar?
+### Vamos conversar?
 
 Tenho interesse em vagas de desenvolvimento — CLT, PJ ou estágio, com início imediato.
 
