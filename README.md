@@ -1,117 +1,129 @@
-# Samuel Neves
+<div align="center">
 
-**Desenvolvedor Full Stack | Analista de TI**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=190&section=header&text=Samuel%20Neves&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Desenvolvedor%20Full%20Stack%20%C2%B7%20Java%20%C2%B7%20Spring%20Boot%20%C2%B7%20React&descAlignY=60&descSize=18" width="100%" alt="Samuel Neves — Desenvolvedor Full Stack"/>
 
-Desenvolvo aplicações web, APIs e automações, com experiência também em infraestrutura, redes e servidores.
+<a href="https://samuelneves.vercel.app">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=1F6FEB&center=true&vCenter=true&width=600&lines=APIs+REST+com+Java+e+Spring+Boot;Interfaces+com+React%2C+Next.js+e+TypeScript;Integra%C3%A7%C3%B5es%2C+automa%C3%A7%C3%B5es+e+dados;Aberto+a+oportunidades+%E2%80%94+in%C3%ADcio+imediato" alt="Typing SVG"/>
+</a>
+
+<br/><br/>
+
+<a href="https://samuelneves.vercel.app"><img src="https://img.shields.io/badge/Portfólio-samuelneves.vercel.app-1f6feb?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio"/></a>
+<a href="https://www.linkedin.com/in/samuelronevesdev"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:samuelneves538@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<br/>
+<img src="https://img.shields.io/badge/status-aberto%20a%20oportunidades-2ea043?style=flat-square" alt="Aberto a oportunidades"/>
+<img src="https://img.shields.io/badge/CLT%20%7C%20PJ%20%7C%20estágio-início%20imediato-8b949e?style=flat-square" alt="CLT, PJ ou estágio"/>
+
+</div>
+
+---
+
+## 👋 Sobre mim
+
+Sou **desenvolvedor full stack** e **Analista de TI**, formado em **Sistemas de Informação** (IESGO, 2025). Construo **APIs em Java/Spring Boot**, **interfaces em React/Next.js** e **integrações entre sistemas** — e, por cuidar de infraestrutura no dia a dia, sei colocar o que eu desenvolvo no ar: servidores Linux, Docker, bancos de dados e cloud.
+
+- 🎯 **Busco:** vaga de Desenvolvedor Full Stack / Back-end Java (júnior)
+- 🛠️ **Hoje:** integro um ERP corporativo com outras ferramentas e desenvolvo uma plataforma interna de relatórios (Spring Boot + React + Oracle)
+- 🌱 **Estudando:** Java a fundo (do básico ao profissional) e boas práticas de APIs
+- 🌎 **Idiomas:** português nativo · inglês intermediário (B1 — EF SET)
+
+> 🇺🇸 *Full stack developer (Java · Spring Boot · React · TypeScript) based in Brazil. I build REST APIs, web apps and system integrations, and I deploy them myself. Open to opportunities.*
+
+---
+
+## 🚀 Projetos em destaque
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 📈 [BMSS — Bitcoin Market Sentiment System](https://github.com/SamuelRNeves/bmss)
+Monitora notícias e dados do Bitcoin e classifica o **sentimento do mercado** com IA. Meu TCC — front na Vercel e back-end Java rodando em VM na Oracle Cloud.
+
+`Next.js` `TypeScript` `Tailwind` `Java` `Spring Boot` `Python`
+
+<a href="https://bmss-sytem.vercel.app"><img src="https://img.shields.io/badge/▶%20Ver%20online-2ea043?style=flat-square" alt="Demo"/></a>
+<a href="https://github.com/SamuelRNeves/bmss"><img src="https://img.shields.io/badge/Código-181717?style=flat-square&logo=github" alt="Código"/></a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🔁 [Relay — entrega de webhooks](https://github.com/SamuelRNeves/relay)
+Serviço que recebe eventos e entrega webhooks com **fila, tentativas automáticas (retry) e painel** de acompanhamento — o tipo de peça que sustenta integrações em produção.
+
+`Java` `Maven` `Docker Compose`
+
+<img src="https://img.shields.io/badge/em%20desenvolvimento-d29922?style=flat-square" alt="Em desenvolvimento"/>
+<a href="https://github.com/SamuelRNeves/relay"><img src="https://img.shields.io/badge/Código-181717?style=flat-square&logo=github" alt="Código"/></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 💳 Mensalli — cobrança recorrente
+Micro-SaaS para pequenos negócios (personal trainers, academias, escolinhas): **gestão de alunos e cobrança recorrente via Pix e boleto**.
+
+`Java` `Spring Boot` `React`
+
+<img src="https://img.shields.io/badge/em%20desenvolvimento-d29922?style=flat-square" alt="Em desenvolvimento"/>
+
+</td>
+<td width="50%" valign="top">
+
+### 📊 Carbom Report Hub
+Plataforma interna de relatórios para o time administrativo-financeiro: **API REST em Spring Boot sobre banco Oracle do ERP** e front em React/TypeScript. *(Projeto corporativo — código privado.)*
+
+`Java 17` `Spring Boot` `JDBC` `Oracle` `React` `TypeScript`
+
+<a href="https://samuelneves.vercel.app"><img src="https://img.shields.io/badge/Detalhes%20no%20portfólio-1f6feb?style=flat-square" alt="Portfólio"/></a>
+
+</td>
+</tr>
+</table>
+
+<p align="center"><a href="https://github.com/SamuelRNeves?tab=repositories">Ver todos os repositórios →</a></p>
+
+---
+
+## 🧰 Stack
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/samuelronevesdev">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
-  </a>
-  <a href="https://wa.me/qr/4GD5H3ICOBN7O1">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white">
-  </a>
-  <a href="mailto:samuelneves538@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
-  </a>
+  <b>Back-end</b><br/>
+  <img src="https://skillicons.dev/icons?i=java,spring,nodejs,python,fastapi&perline=10" alt="Back-end"/>
 </p>
-
----
-
-## Sobre mim
-
-Sou profissional de TI com experiência em infraestrutura, servidores, redes e suporte técnico, atualmente atuando como Analista de TI.
-
-Meu foco de carreira é o desenvolvimento de software, com experiência na construção de aplicações web, APIs e automações utilizando tecnologias de Frontend e Backend.
-
-Tenho interesse em:
-
-- Desenvolvimento Web
-- APIs e Backend
-- Automação de processos
-- Bancos de dados
-- Cloud e infraestrutura
-- Sistemas e dashboards
-
----
-
-## Tecnologias
-
-### Frontend
-
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white">
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white">
-</p>
-
-### Backend
-
-<p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white">
-</p>
-
-### Banco de dados
-
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white">
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
-  <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white">
-</p>
-
-### DevOps e ferramentas
-
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
-</p>
-
----
-
-## Projetos
-
-### BMSS — Bitcoin Market Sentiment System
-
-Sistema desenvolvido para monitorar notícias e dados relacionados ao Bitcoin e analisar o sentimento do mercado utilizando Inteligência Artificial.
-
-**Tecnologias:**  
-`Next.js` `React` `TypeScript` `TailwindCSS` `Java` `Spring Boot` `Python`
-
-[Ver projeto no GitHub](https://github.com/SamuelRNeves/bmss)
-
----
-
-### Clientes API
-
-API REST desenvolvida para gerenciamento e cadastro de clientes.
-
-**Tecnologias:**  
-`JavaScript` `Node.js` `API REST`
-
-[Ver projeto no GitHub](https://github.com/SamuelRNeves/clientes-api)
-
----
-
-## Contato
-
-Se quiser conversar sobre desenvolvimento, tecnologia ou oportunidades profissionais:
-
-**Email:** samuelneves538@gmail.com  
-**LinkedIn:** [linkedin.com/in/samuelronevesdev](https://www.linkedin.com/in/samuelronevesdev)  
-**GitHub:** [github.com/SamuelRNeves](https://github.com/SamuelRNeves)
-
----
-
 <p align="center">
-  Desenvolvendo, aprendendo e evoluindo continuamente.
+  <b>Front-end</b><br/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css&perline=10" alt="Front-end"/>
 </p>
+<p align="center">
+  <b>Dados, infra e ferramentas</b><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,docker,linux,git,github,vercel&perline=10" alt="Dados e infra"/>
+</p>
+
+---
+
+## 💼 Experiência
+
+| Período | Função | O que faço |
+|---|---|---|
+| 09/2025 – atual | **Analista de TI** · Carbom Brasil | Integrações com o ERP, automação de processos, plataforma interna de relatórios, administração de servidores, rede e VMware |
+| 2025 – atual | **Desenvolvedor Full Stack** · freelancer | Sites, sistemas web e APIs para clientes |
+
+🎓 **Bacharel em Sistemas de Informação** — IESGO (2021–2025)
+
+---
+
+<div align="center">
+
+### 📬 Vamos conversar?
+
+Tenho interesse em vagas de desenvolvimento — CLT, PJ ou estágio, com início imediato.
+
+<a href="mailto:samuelneves538@gmail.com"><img src="https://img.shields.io/badge/samuelneves538@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://www.linkedin.com/in/samuelronevesdev"><img src="https://img.shields.io/badge/linkedin.com/in/samuelronevesdev-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:0d1117&height=110&section=footer" width="100%" alt=""/>
+
+</div>
